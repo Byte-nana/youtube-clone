@@ -1,0 +1,79 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "5POQ3deFOkgPG-i7SnloFqbo0Go",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "lS2xHl8Sdtxk3YWdiv7mhe2Yp_o",
+      "id": "5754Al_1kQQ",
+      "snippet": {
+        "publishedAt": "2026-10-12T04:00:32Z",
+        "channelId": "UCwoZXpwX1GP5_ygMkGt-xnA",
+        "title": "치이카와 - 인어섬 우사기 랩 (Usagi Rap) [가사/발음]",
+        "description": "치이카와(ちいかわ) 인어섬 에피소드의 중독성 넘치는 '우사기 랩(Usagi Rap)' 가사/발음 영상입니다.\n\n🎵 곡명: 우사기 랩 (인어섬 편)\n🎙️ 성우: 오자와 아리 (小澤亜李)\n\n#치이카와 #우사기 #우사기랩 #인어섬 #UsagiRap #가사 #발음 #해석 #윤슬",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "윤슬",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "ko",
+        "localized": {
+          "title": "치이카와 - 인어섬 우사기 랩 (Usagi Rap) [가사/발음]",
+          "description": "치이카와(ちいかわ) 인어섬 에피소드의 중독성 넘치는 '우사기 랩(Usagi Rap)' 가사/발음 영상입니다.\n\n🎵 곡명: 우사기 랩 (인어섬 편)\n🎙️ 성우: 오자와 아리 (小澤亜李)\n\n#치이카와 #우사기 #우사기랩 #인어섬 #UsagiRap #가사 #발음 #해석 #윤슬"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M12S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "regionRestriction": {
+          "blocked": ["RU"]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1357788",
+        "likeCount": "6847",
+        "favoriteCount": "0",
+        "commentCount": "203"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

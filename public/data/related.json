@@ -1,0 +1,1152 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "TzRKD8uq8xCY7Dj_ALY5EYDifmY",
+  "nextPageToken": "CBkQAA",
+  "regionCode": "KR",
+  "pageInfo": {
+    "totalResults": 153639,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "S-f721pFhSMiZ58zYwaA-6R4ZxQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VV9riLFQPmE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-17T22:00:03Z",
+        "channelId": "UC_l7LjN8D46zR5OT7VOcN1Q",
+        "title": "많이 뒤틀린 우사기랩",
+        "description": "노래 : うさぎラップ(토끼의 랩) 🎙️가수 : 치이카와 인어섬의 비밀ost ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VV9riLFQPmE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VV9riLFQPmE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VV9riLFQPmE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VV9riLFQPmE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VV9riLFQPmE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "도치MUSIC",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-17T22:00:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XUBbpxkz0xi-Ta58GHZvL6l7vYU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Jyz-oX3XD4U"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-07T12:51:22Z",
+        "channelId": "UCo_HoRbsUDjxrXHt438ZDTA",
+        "title": "664.[무료악보] 우사기 랩 (Solo ver.) - 치이카와 드럼커버 【★★★☆☆】 drums tutorial 드럼 악보 【TAB】",
+        "description": "하루드럼 #드럼 #drumtabs Purchase [TAB] [악보구매 하러가기] https://harumusic.co.kr/86/?idx=3493 개인 레슨 안내 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Jyz-oX3XD4U/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "하루드럼",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-07T12:51:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yGaLhuhy7EeJmvikWXEWnZaR4hw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5754Al_1kQQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-12T04:00:32Z",
+        "channelId": "UCwoZXpwX1GP5_ygMkGt-xnA",
+        "title": "치이카와 - 인어섬 우사기 랩 (Usagi Rap) [가사/발음]",
+        "description": "치이카와(ちいかわ) 인어섬 에피소드의 중독성 넘치는 '<b>우사기 랩</b>(Usagi Rap)' 가사/발음 영상입니다. 곡명: <b>우사기 랩</b> (인어섬 편) ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/5754Al_1kQQ/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "윤슬",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-12T04:00:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XuW1EMhV98s6MJhPRUQrszHhStg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "S_a8LU5MYVY"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-10T08:53:13Z",
+        "channelId": "UCI4T-KdrBRA9jrqIDmTb4Fw",
+        "title": "우사기 랩(With 리듬감이있는녀석들 Ver.) 가사",
+        "description": "<b>우사기 랩</b>(With 리듬감이있는녀석들 Ver.) 가사 #치이카와 #<b>우사기</b> #<b>우사기랩</b> #Chiikawa #Usagi.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/S_a8LU5MYVY/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "우사몽가",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-10T08:53:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8TnJ6-RzCjTGdS6SzUug2tqid34",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XZF0ZgwfKTY"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-29T22:00:16Z",
+        "channelId": "UCodV3lVs_ZQ_xQjnI7bo04g",
+        "title": "먼가 작고 시끄러운 우사기 모음",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/XZF0ZgwfKTY/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "햄티비tv",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-29T22:00:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EUCqLE2OdgDc9UOl5iCeHpJc6ww",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ovc93Q47zks"
+      },
+      "snippet": {
+        "publishedAt": "2026-09-23T13:19:48Z",
+        "channelId": "UCxmKH2m1IHbapGueO2qQzew",
+        "title": "인어섬 우사기랩 1시간",
+        "description": "반복재생용 #ちいかわ #chiikawa.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ovc93Q47zks/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ovc93Q47zks/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ovc93Q47zks/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ovc93Q47zks/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ovc93Q47zks/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "도시락도 락이다",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-09-23T13:19:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2PZuXLr9964EE8St14YQN7wThTk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EiHCLBeesaU"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-08T05:00:06Z",
+        "channelId": "UCxmKH2m1IHbapGueO2qQzew",
+        "title": "리듬감 있는 자들 -「우사기 랩」 한국어 cover",
+        "description": "사용된 목소리 소스는 전부 먼작귀입니다!! 3시간 동안 만들었는데 15초라니 빡세네요 한국판 <b>우사기</b> 목소리를 최대한 많이 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EiHCLBeesaU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EiHCLBeesaU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EiHCLBeesaU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EiHCLBeesaU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EiHCLBeesaU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "도시락도 락이다",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-08T05:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0HIVW9SS1p3fZzEEf08J-C4a-zc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rob0WiMTKIw"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-12T22:00:27Z",
+        "channelId": "UCFGtl2RD3b7G-1A-bdmgEJA",
+        "title": "[먼작귀] 우사기 랩이 너무 중독적임 ㅋㅋㅋ ",
+        "description": "먼작귀의 자유로운 영혼, <b>우사기</b>가 부르는 <b>우사기 랩</b>! 듣다 보면 어느새 흥얼거리게 되는 <b>우사기</b>만의 매력! 먼작귀(치이카와) 팬 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rob0WiMTKIw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rob0WiMTKIw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rob0WiMTKIw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rob0WiMTKIw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rob0WiMTKIw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "숏툰네트워크",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-12T22:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "H3tT6tmBzc0cNxfD-JSZsPIE3kE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "39QACI7fV9E"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-23T11:30:05Z",
+        "channelId": "UCoE4dQDYjziwLGXns906vGA",
+        "title": "Chiikawa Usagi Rap 🎤 (Rhythm-oriented ver.) Usagi (CV.Ozawa Ari), Momonga (CV.Iguchi Yuka), Mermaid",
+        "description": "Usagi Rap (Rhythm-oriented ver.) Ultimate Usagi & Momonga remix highlight! The legendary rap scene featuring Chiikawa's ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/39QACI7fV9E/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Mucha Life",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-23T11:30:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "D1llvJmoiCD-8kbkSRx7-zFg9MQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0A1lcsoGCs8"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-30T06:15:33Z",
+        "channelId": "UCGS6cF75ZieNdszK_3BrQZQ",
+        "title": "[급식걸즈] 우사기랩 챌린지 ㅋㅋㅋㅋ #치키카와 #먼작귀 #usagi",
+        "description": "급식왕 #급식걸즈 #유형 비즈니스 메일: schoolfoodgirls@sandboxnetwork.net 급식왕 채널 링크 https://www.youtube.com/c/급식 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0A1lcsoGCs8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0A1lcsoGCs8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0A1lcsoGCs8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0A1lcsoGCs8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0A1lcsoGCs8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "급식걸즈",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-30T06:15:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "RDJuIP8I8FS6GG4DpXdvwBJMqKk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rPXIMbFREYs"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-13T01:00:14Z",
+        "channelId": "UC3MzKO2JkHd9ZTMOSZALh0Q",
+        "title": "하치와레/타나카 마코토 - 혼잣말(ひとりごつ) [가사/발음/해석]",
+        "description": "TJ : 68989 / 금영 : 먼작귀 ED 원곡 : https://www.youtube.com/watch?v=8SoWzkMO1YQ ㅡ 게시물에서 신청곡 받고 있습니다!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rPXIMbFREYs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rPXIMbFREYs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rPXIMbFREYs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rPXIMbFREYs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rPXIMbFREYs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "지구의 가사집 [J-POP]",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-13T01:00:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "n8wdcQICXoEY2SpeqJhFxWU5yd8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LF0HRg8w4ws"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-13T10:04:25Z",
+        "channelId": "UC7ArKDJ00qt3JBhfaum3Q2Q",
+        "title": "Shima no Uta (The Island Song)",
+        "description": "Provided to YouTube by Milan Records Shima no Uta (The Island Song) · Shugo Tokumaru Chiikawa the Movie: The Secret of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LF0HRg8w4ws/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LF0HRg8w4ws/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LF0HRg8w4ws/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LF0HRg8w4ws/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LF0HRg8w4ws/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shugo Tokumaru - Topic",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-13T10:04:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SPlLNqwPwaU3cG8OYdtGilQsvRY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2ThY3QBf_yE"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-16T08:30:28Z",
+        "channelId": "UC9FNiG45LYQPBKn3cukVGvA",
+        "title": "✂️우사기랩이 나오는 LP판 만들기?!",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2ThY3QBf_yE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2ThY3QBf_yE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2ThY3QBf_yE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2ThY3QBf_yE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2ThY3QBf_yE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "굥아님의 리뷰세상",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-16T08:30:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xYdCxCQ4wyntIQtxa00vjL7UpN4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "91cqfuVQqfo"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-27T08:45:03Z",
+        "channelId": "UCU5Bngb-griCg_96ZXpXOgg",
+        "title": "어른다운게 뭔데",
+        "description": "나에게 아낌없이 투자 뿌-릿 AI Tool: GPT2 / GPT2.5 / Kling 3.0 / Seedance 2.5 Capcut sound / Suno /Eleven labs 모든 영상 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/91cqfuVQqfo/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "정서불안 김햄찌",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-27T08:45:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "s0Fcbrt3VDtfFBmgQO7KfzHPBXE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9sPAUUpeKWM"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-12T09:47:39Z",
+        "channelId": "UCcuKUswAUKsCBCr6bUTAr4w",
+        "title": "우사기 랩 (의인화) usagi rap #우사기랩 #우사기 #모몽가 #밤만쥬 #쿠리만쥬 #usagi #chiikawa #먼작귀 #치이카와 #edit #shorts",
+        "description": "Thank u for watching my video ❤️\u200d   ⚠️불펌 절대 금지⚠️ ⚠️Don't reupload my video anything.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9sPAUUpeKWM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9sPAUUpeKWM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9sPAUUpeKWM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9sPAUUpeKWM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9sPAUUpeKWM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "𝒚𝒆𝒔𝒐𝒍",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-12T09:47:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mBaJkTTou3LVfyLvmsf4v0LePX4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "O_AWFh6ESLU"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-25T04:48:15Z",
+        "channelId": "UC7oB1qGIwbbBJNcxO30WMLw",
+        "title": "먼작귀 우사기 지점토로 만들기",
+        "description": "먼작귀 #우사기 #만들기 #지점토 #우사기랩.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/O_AWFh6ESLU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/O_AWFh6ESLU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/O_AWFh6ESLU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/O_AWFh6ESLU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/O_AWFh6ESLU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "조각가 뭉스 MOONGS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-25T04:48:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MPHFQq0VwD_RlDvgQARE6BpNnaA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "IqH4XPPcku4"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-15T08:00:26Z",
+        "channelId": "UCQmcltnre6aG9SkDRYZqFIg",
+        "title": "린사기 랩🐰 #chiikawa #치이카와 #usagi #우사기 #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/IqH4XPPcku4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/IqH4XPPcku4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/IqH4XPPcku4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/IqH4XPPcku4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/IqH4XPPcku4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "아오쿠모 린 AOKUMO RIN",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-15T08:00:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jVRmwKdy1yqKVLGE5QMW4cz88AE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iien7Pl-w68"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-30T07:50:14Z",
+        "channelId": "UCI8SROmdZUHQhgrCJwlbeqQ",
+        "title": "우사기랩 풀버전 ㅋㅋㅋㅋ (쩌쩌의모험 Ver.)",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/iien7Pl-w68/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "쩌쩌의모험",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-30T07:50:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EP0n_IN_zMWi_WZVirvBo7_EJ_Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EKHhkeyEKpw"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-06T03:00:06Z",
+        "channelId": "UCxmKH2m1IHbapGueO2qQzew",
+        "title": "인어섬 우사기랩 노래방 (no vocal)",
+        "description": "반주 추출한 찐 노래방 버전 은근 어려워요 우라↘ *수익을 창출하지 않는 팬 영상입니다 #ちいかわ #chiikawa #karaoke #うさぎ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/EKHhkeyEKpw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "도시락도 락이다",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-06T03:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NCxxPn6d1BqmvGDENeaxVijDkVc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xxGr26gtl4A"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-26T08:00:24Z",
+        "channelId": "UCjhNoH8FtnbbT68gM5PQHHg",
+        "title": "우사기랩 - 벨키 cover",
+        "description": "벨키 https://www.youtube.com/@%EB%B2%A8%ED%82%A4 ➤사용된 라이브 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xxGr26gtl4A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xxGr26gtl4A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xxGr26gtl4A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xxGr26gtl4A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xxGr26gtl4A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "제로제로 ZEROZERO",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-26T08:00:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6cErHLEluZQruEFRNC477fEb2QQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "99-UP1wWq7o"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-20T08:19:46Z",
+        "channelId": "UCcO9Eoj1kH6GSe1b-ls5oWw",
+        "title": "우사기 랩 리코더 치이카와 리코더",
+        "description": "우사기 랩 리코더 버전입니다~ 랩 특성상 음으로 옮기기 애매한 부분이 있어 최대한 리코더로 연주하기 쉽게 조금 바꾸어 연주한 부분 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/99-UP1wWq7o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/99-UP1wWq7o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/99-UP1wWq7o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/99-UP1wWq7o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/99-UP1wWq7o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "띠아노쌤",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-20T08:19:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "RIOjiRLy_Fjwa1renAtZO_5wBsU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FukobUy9vqY"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-04T12:40:51Z",
+        "channelId": "UCI4T-KdrBRA9jrqIDmTb4Fw",
+        "title": "우사기 랩 1시간 반복(우사기 Solo)",
+        "description": "치이카와 #우사기 #우사기랩 #Chiikawa #Usagi #1시간반복.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FukobUy9vqY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FukobUy9vqY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FukobUy9vqY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FukobUy9vqY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "우사몽가",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-04T12:40:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iOYxyWQ313WN_HQYIUqRtFqz-X8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "62KKrmmfrN8"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-07T09:09:05Z",
+        "channelId": "UCwhza1TFHmQxn2_C9y6-6Cw",
+        "title": "중독성 미쳤다는 극장판 우사기 랩",
+        "description": "이번에 소개해 드릴 곡은 うさぎ(우사기)의 「うさぎラップ」(우사기 랩)입니다. 극장판 치이카와: 인어섬의 비밀에 등장하는 극중 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/62KKrmmfrN8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/62KKrmmfrN8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/62KKrmmfrN8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/62KKrmmfrN8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/62KKrmmfrN8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "제이팝 코드",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-07T09:09:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "fJMvFdWnDy5sJWwdgcGqhgNeZhs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pi5b7FlARIA"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-02T08:00:11Z",
+        "channelId": "UCx8IhwapX8E7uooFYJIeVZw",
+        "title": "먼작귀 우사기 성대모사 해봤는데.. 얼마나 똑같을까?!🐰🤣  #먼작귀 #우사기 #성대모사",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pi5b7FlARIA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pi5b7FlARIA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pi5b7FlARIA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pi5b7FlARIA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pi5b7FlARIA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "유라야놀자(Let's play YURA)",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-02T08:00:11Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "boeUE_4P2Aw_d95GKjsetcVv9dI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "M78X8IeNvls"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-07T00:31:15Z",
+        "channelId": "UCjveSecn0fZ8U7D0H8l7NSA",
+        "title": "우사기는 처음부터 할머니의 정체를 알고 있었을까?",
+        "description": "우사기는 친절한 할머니의 정체를 처음부터 눈치채고 있었을까요? 먼작귀(치이카와)의 설정과 장면을 바탕으로 새롭게 해석하는 2차 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/M78X8IeNvls/sardefault.jpg",
+            "width": 941,
+            "height": 1672
+          }
+        },
+        "channelTitle": "덕후아님",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-07T00:31:15Z"
+      }
+    }
+  ]
+}
