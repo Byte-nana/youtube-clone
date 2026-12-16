@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useParams } from 'react-router';
 import VideoCard from '../components/VideoCard.jsx';
+import { searchVideos } from '../api/youtube.js';
 
 export default function Videos() {
   let { search } = useParams();
@@ -13,16 +14,7 @@ export default function Videos() {
     data: videos,
   } = useQuery({
     queryKey: ['videos'],
-    queryFn: async () => {
-      const res = await fetch('/data/keyword.json');
-      const data = await res.json();
-      const videos = data.items.map((item) => ({
-        ...item,
-        id: item.id.videoId,
-      }));
-
-      return videos;
-    },
+    queryFn: searchVideos,
   });
 
   if (isPending) return <p>Loading...</p>;

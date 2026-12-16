@@ -9,6 +9,8 @@ export default function Searchbar() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+
+    if (text.trim().length <= 0) return;
     navigate(`/videos/${text}`);
   };
 

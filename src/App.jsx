@@ -1,9 +1,9 @@
-import './App.css';
 import { createBrowserRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
-import Home from '../page/Home.jsx';
-import Videos from '../page/Videos.jsx';
-import VideoDetail from '../page/VideoDetail.jsx';
+import Home from './pages/Home.jsx';
+import Videos from './pages/Videos.jsx';
+import VideoDetail from './pages/VideoDetail.jsx';
+import './App.css';
 
 const router = createBrowserRouter([
   {
