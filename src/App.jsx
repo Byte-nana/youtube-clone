@@ -1,26 +1,16 @@
-import { createBrowserRouter } from 'react-router';
-import { RouterProvider } from 'react-router/dom';
-import Home from './pages/Home.jsx';
-import Videos from './pages/Videos.jsx';
-import VideoDetail from './pages/VideoDetail.jsx';
+import { Outlet } from 'react-router';
 import './App.css';
-
-const router = createBrowserRouter([
-  {
-    path: '/',
-    Component: Home,
-    children: [
-      { path: 'videos/:search', Component: Videos },
-      {
-        path: 'videos/detail/:videoId',
-        Component: VideoDetail,
-      },
-    ],
-  },
-]);
+import Header from './components/Header';
 
 function App() {
-  return <RouterProvider router={router}></RouterProvider>;
+  return (
+    <>
+      <Header />
+      <main>
+        <Outlet />
+      </main>
+    </>
+  );
 }
 
 export default App;
