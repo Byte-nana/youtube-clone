@@ -1,7 +1,7 @@
 import { BsYoutube } from 'react-icons/bs';
-import Profile from './Profile';
 import avatar from '../assets/avatar.png';
-import Searchbar from './Searchbar';
+import Profile from './Profile.jsx';
+import Searchbar from './Searchbar.jsx';
 
 export default function Header() {
   return (

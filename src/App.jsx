@@ -1,18 +1,18 @@
 import './App.css';
 import { createBrowserRouter } from 'react-router';
 import { RouterProvider } from 'react-router/dom';
-import Home from '../page/Home';
-import Video from '../page/Video';
-import VideoDetail from '../page/VideoDetail';
+import Home from '../page/Home.jsx';
+import Videos from '../page/Videos.jsx';
+import VideoDetail from '../page/VideoDetail.jsx';
 
 const router = createBrowserRouter([
   {
     path: '/',
     Component: Home,
     children: [
-      { path: 'video', Component: Video },
+      { path: 'videos/:search', Component: Videos },
       {
-        path: 'video/:videoId',
+        path: 'videos/detail/:videoId',
         Component: VideoDetail,
       },
     ],
