@@ -1,10 +1,10 @@
 {
   "kind": "youtube#searchListResponse",
-  "etag": "QtG7z8-W6eJkNfb6OzTYRGzq7y8",
+  "etag": "79k2OgynjmIiNZ2hbKr0jIQxd3I",
   "nextPageToken": "CBkQAA",
   "regionCode": "KR",
   "pageInfo": {
-    "totalResults": 537110,
+    "totalResults": 541742,
     "resultsPerPage": 25
   },
   "items": [
@@ -59,6 +59,50 @@
     },
     {
       "kind": "youtube#searchResult",
+      "etag": "CgGM5nfNHh5GjlZRYgP0DywaJEA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XukRkFt90HY"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-12T01:00:19Z",
+        "channelId": "UCF4Wxdo3inmxP-Y59wXDsFw",
+        "title": "귀여운데 먼가 빡세고 짠한.. 韓中日 휩쓴 &#39;치이카와&#39; 열풍 [뉴스.zip/MBC뉴스]",
+        "description": "00:00 겨울 새벽 비에도 오픈런‥'치이카와' 장난감에 왜 열광? (2026.12.10/뉴스데스크/MBC) 01:39 작고 귀여운데 뭔가 치열‥'먼 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XukRkFt90HY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XukRkFt90HY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XukRkFt90HY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XukRkFt90HY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XukRkFt90HY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MBCNEWS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-12T01:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
       "etag": "fA7qUU_QQSgK_DfM6ygkSBwgE0Q",
       "id": {
         "kind": "youtube#video",
@@ -103,144 +147,46 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "Tw-3tpXEDFALvC0HLH0seUjapUg",
+      "etag": "-hAYiImpqSXJX7PzDwEDaXUek44",
       "id": {
         "kind": "youtube#video",
-        "videoId": "O4tr8Q-MFP0"
+        "videoId": "bvjwRoiSjEs"
       },
       "snippet": {
-        "publishedAt": "2026-12-10T00:00:02Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 264화_술 탄 커피 / 숙취",
-        "description": "",
+        "publishedAt": "2026-11-03T03:27:03Z",
+        "channelId": "UCR_rjVb75ZNYtM67t02XedA",
+        "title": "Pajama Parties no Uta",
+        "description": "Provided to YouTube by nagano/chiikawa committee Pajama Parties no Uta · パジャマパーティーズ Pajama Parties no Uta ...",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/default.jpg",
+            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "AniBox",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-10T00:00:02Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "iBBUhwwglB52o-E8E-OTz69j5y8",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "MVOyh2ItiLw"
-      },
-      "snippet": {
-        "publishedAt": "2026-12-10T00:01:06Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 265화_샘솟는 곳 1",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "AniBox",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-12-10T00:01:06Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "wSyeIeK3Wjbqkqq2Pvraedr9LzE",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "S1iZwD0BNYM"
-      },
-      "snippet": {
-        "publishedAt": "2026-10-28T20:40:34Z",
-        "channelId": "UCsJdewRD8POIglrXjtXsSqg",
-        "title": "귀여운데 왜 이렇게 빡세? 치이카와(먼작귀) 세계관 완전 정리 2026",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
         },
-        "channelTitle": "데카카와",
+        "channelTitle": "Pajama Parties - Topic",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-10-28T20:40:34Z"
+        "publishTime": "2026-11-03T03:27:03Z"
       }
     },
     {
@@ -289,50 +235,6 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "oy_xnk0eZMnQSJ3nJC1Dq1e24Zw",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "bvjwRoiSjEs"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-03T03:27:03Z",
-        "channelId": "UCR_rjVb75ZNYtM67t02XedA",
-        "title": "Pajama Parties no Uta",
-        "description": "Provided to YouTube by nagano/chiikawa committee Pajama Parties no Uta · パジャマパーティーズ · RAPPIXEL Pajama Parties ...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/bvjwRoiSjEs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Pajama Parties - Topic",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-03T03:27:03Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
       "etag": "97G-dzjwGNPzvkioLNQ5tDytnRk",
       "id": {
         "kind": "youtube#video",
@@ -342,7 +244,7 @@
         "publishedAt": "2026-08-27T00:00:33Z",
         "channelId": "UCRV0Gb4i99Aj9UiqCE8xlvw",
         "title": "[극장판 치이카와: 인어 섬의 비밀] 메인 예고편",
-        "description": "더 크고, 더 길게 만나는 치이카와! 수상하고 매콤한 비밀이 밝혀진다  \u200d♀️ 9월 30일 한국 개봉 확정! [극장판 치이카와: 인어 섬의 ...",
+        "description": "더 크고, 더 길게 만나는 치이카와! 수상하고 매콤한 비밀이 밝혀진다  ‍♀️ 9월 30일 한국 개봉 확정! [극장판 치이카와: 인어 섬의 ...",
         "thumbnails": {
           "default": {
             "url": "https://i.ytimg.com/vi/-DjykB2XImc/default.jpg",
@@ -377,36 +279,46 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "lxw3PjzxHwfMn0D_3ivCusdvN-0",
+      "etag": "CvFmVQ2B0ITIzI2YVZTX3vdduJ8",
       "id": {
-        "kind": "youtube#playlist",
-        "playlistId": "PLsmaUhkCwW3q5q46uc9So2b4D-pZqVZOV"
+        "kind": "youtube#video",
+        "videoId": "S1iZwD0BNYM"
       },
       "snippet": {
-        "publishedAt": "2022-12-12T08:02:00Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀",
-        "description": "",
+        "publishedAt": "2026-10-28T20:40:34Z",
+        "channelId": "UCsJdewRD8POIglrXjtXsSqg",
+        "title": "귀여운데 왜 이렇게 빡세? 치이카와(먼작귀) 세계관 완전 정리 2026",
+        "description": "일을 안 하면 밥을 못 먹고, 일거리는 선착순, 자격증 시험엔 떨어지고, 술 한 잔에도 면허가 필요한 세계. 집 밖엔 '이렇게 돼 버렸어…",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/GKC1P0mCt4o/default.jpg",
+            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/GKC1P0mCt4o/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/GKC1P0mCt4o/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/hqdefault.jpg",
             "width": 480,
             "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/S1iZwD0BNYM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
           }
         },
-        "channelTitle": "AniBox",
+        "channelTitle": "데카카와",
         "liveBroadcastContent": "none",
-        "publishTime": "2022-12-12T08:02:00Z"
+        "publishTime": "2026-10-28T20:40:34Z"
       }
     },
     {
@@ -504,51 +416,46 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "3TzSI14N4WNuANtDGG3uTxWog3Y",
+      "etag": "qsqPGUfN7hlWx8kBT7D6jA_NkCM",
       "id": {
         "kind": "youtube#video",
-        "videoId": "N3YTajzuO0Q"
+        "videoId": "8nK05k33c2o"
       },
       "snippet": {
-        "publishedAt": "2026-12-08T10:08:49Z",
-        "channelId": "UCXiZ4z9T-F7xjxTIKNwrf3A",
-        "title": "일본 엔저여행갔다가 치이카와에 5억털리고 정신나간 여행브이로그.",
-        "description": "지금이 엔저여행 딱임.. 모두 가3.",
+        "publishedAt": "2026-11-22T02:00:06Z",
+        "channelId": "UC-wXiKNDOCFv9xM_PmFMFQg",
+        "title": "배꼽 빠지는 치이카와 친구들 개그 레전드 모음집 🤣",
+        "description": "별똥별한테 「카메라 사게 해 주세요」 세 번 비는 하치와레, 과자 앞에서 바로 풀린 갑옷 아저씨, 「울어버렸어」까지 보기만 해도 빵 ...",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/default.jpg",
+            "url": "https://i.ytimg.com/vi/8nK05k33c2o/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/8nK05k33c2o/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/8nK05k33c2o/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/8nK05k33c2o/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/8nK05k33c2o/maxresdefault.jpg",
             "width": 1280,
             "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/N3YTajzuO0Q/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
           }
         },
-        "channelTitle": "오드윤",
+        "channelTitle": "치이카와사랑단",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-12-08T10:08:49Z"
+        "publishTime": "2026-11-22T02:00:06Z"
       }
     },
     {
@@ -602,85 +509,95 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "tWrd45E4rhZV2oQj5B0Bb5BO3u4",
-      "id": {
-        "kind": "youtube#playlist",
-        "playlistId": "PLaUZEt3Re-Ig"
-      },
-      "snippet": {
-        "publishedAt": "2026-08-16T12:04:49Z",
-        "channelId": "UCXMzzBMseSHEdpRN-9Jy8AQ",
-        "title": "치이카와 인어섬 OST",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/XxRkIoZqf20/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/XxRkIoZqf20/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/XxRkIoZqf20/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "카와이퀸",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-08-16T12:04:49Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "LKxI6HRvN6pCp29_qIS0NCRbMVk",
+      "etag": "XLAZcAef2jxDXNzO6Vi987xA41w",
       "id": {
         "kind": "youtube#video",
-        "videoId": "oU3in_DO4CI"
+        "videoId": "vZSjhXuuhJY"
       },
       "snippet": {
-        "publishedAt": "2026-11-19T00:00:22Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 257화_해피 버스데이",
-        "description": "먼가 작고 귀여운 녀석 257화 해피 버스데이 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "publishedAt": "2026-10-25T04:34:13Z",
+        "channelId": "UCwdmbO2Nnx62EE3UsR-_cUg",
+        "title": "먼작귀 롤러코스터 투어 POV #치이카와 #chiikawa #ちいかわ",
+        "description": "치이카와 세계로 떠나는 3D 롤러코스터 여행! 치이카와, 하치와레, 우사기와 함께 먼작귀 세계를 롤러코스터를 타고 탐험해 보세요!",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/default.jpg",
+            "url": "https://i.ytimg.com/vi/vZSjhXuuhJY/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/vZSjhXuuhJY/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/vZSjhXuuhJY/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/vZSjhXuuhJY/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/vZSjhXuuhJY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "치식백과",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-25T04:34:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ODw1GgTCiGIDLCql65NgomaSv18",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MV3_ctqvFzU"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-08T15:21:42Z",
+        "channelId": "UCv3VEuA8pcAB7bisGyRvKBQ",
+        "title": "🎧좌우음향🎧언제까지나 친구로 지내자 [치이카와 인어섬의 비밀-오늘은 이만 안녕][스포주의]",
+        "description": "본 영상은 팬심으로 제작한 비영리 영상입니다. 사용한 음원은 정식으로 구매했으며, 이 영상은 어떠한 수익 창출을 하지 않습니다.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           },
           "fhd": {
-            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/fhddefault.jpg",
+            "url": "https://i.ytimg.com/vi/MV3_ctqvFzU/fhddefault.jpg",
             "width": 1920,
             "height": 1080
           }
         },
-        "channelTitle": "AniBox",
+        "channelTitle": "인뮤링",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-11-19T00:00:22Z"
+        "publishTime": "2026-10-08T15:21:42Z"
       }
     },
     {
@@ -729,51 +646,95 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "5MEsXYqjT79Ds3qvwvDK6X3eHqE",
+      "etag": "lApMXCI3bgkLRl-59IjrReSyiBo",
       "id": {
         "kind": "youtube#video",
-        "videoId": "UgUjnlEYrec"
+        "videoId": "aMSMEf5v0p4"
       },
       "snippet": {
-        "publishedAt": "2026-12-03T00:01:14Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 263화_기생 2 / 털뭉치",
-        "description": "먼가 작고 귀여운 녀석 263화 기생 2 / 털뭉치 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "publishedAt": "2026-10-11T04:00:23Z",
+        "channelId": "UC_SDabTqzVq6MV7vVnA2sbQ",
+        "title": "[가사포함/일어버전] 귀여운 얼굴에 그렇지 못한 스토리. / 치이카와 인어 섬의 비밀 노래 모음 🪼",
+        "description": "극장판 치이카와 인어 섬의 비밀 노래모음 ᵀᴵᴹᴱ ᴸᴵᴺᴱ 00:00 Kutsuzure 02:57 Shima no Uta 04:13 Kyou no hi wa sayounara ...",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/default.jpg",
+            "url": "https://i.ytimg.com/vi/aMSMEf5v0p4/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/aMSMEf5v0p4/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/aMSMEf5v0p4/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/aMSMEf5v0p4/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/aMSMEf5v0p4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "49.5퍼센트",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-11T04:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "syxfoI0o2z_2opGBnhgwqtmBfvw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "O4tr8Q-MFP0"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T00:00:02Z",
+        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
+        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 264화_술 탄 커피 / 숙취",
+        "description": "먼가 작고 귀여운 녀석 264화 술 탄 커피 / 숙취 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           },
           "fhd": {
-            "url": "https://i.ytimg.com/vi/UgUjnlEYrec/fhddefault.jpg",
+            "url": "https://i.ytimg.com/vi/O4tr8Q-MFP0/fhddefault.jpg",
             "width": 1920,
             "height": 1080
           }
         },
         "channelTitle": "AniBox",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-12-03T00:01:14Z"
+        "publishTime": "2026-12-10T00:00:02Z"
       }
     },
     {
@@ -827,148 +788,6 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "nA1v3g-anMNKEGotoSE9Pxw4iA0",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "hv2io36aKGA"
-      },
-      "snippet": {
-        "publishedAt": "2026-10-24T03:52:02Z",
-        "channelId": "UCrmMDYL-hYk5LADpDoVWddA",
-        "title": "치이카와랑 같이 공부해요! 🐹📝 ｜50/10 뽀모도로｜치이카와 스터디윗미 STUDY WITH ME｜🎧 빗소리, 사각사각 필기 소리 ASMR",
-        "description": "치이카와 #먼작귀 #chiikawa #ちいかわ #스터디윗미 #studywithme #뽀모도로 #pomodoro #ASMR 아기햄찌가 울지도 않고 열심히 ...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/hv2io36aKGA/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "까르 ASMR",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-10-24T03:52:02Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "EguqO3PE-mjxiuW3P4bDYE6Hrxw",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "10NHk3eZRTY"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-05T09:55:21Z",
-        "channelId": "UCbfH-gSNJRnMA5XQJ0vLs3w",
-        "title": "할 말은 하고 사는 치이카와",
-        "description": "치이카와 #먼작귀 #귀여운.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "푸르르",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-05T09:55:21Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
-      "etag": "MM7ZzgV6D1i4wnZC9yK0kXmWDMY",
-      "id": {
-        "kind": "youtube#video",
-        "videoId": "Hg70HsG8u68"
-      },
-      "snippet": {
-        "publishedAt": "2026-11-26T00:01:10Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 260화_보석 사탕 / 뿔",
-        "description": "먼가 작고 귀여운 녀석 260화 보석 사탕 / 뿔 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/Hg70HsG8u68/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "AniBox",
-        "liveBroadcastContent": "none",
-        "publishTime": "2026-11-26T00:01:10Z"
-      }
-    },
-    {
-      "kind": "youtube#searchResult",
       "etag": "WbmZkItSU2h80GJi-eUqADRo0bo",
       "id": {
         "kind": "youtube#video",
@@ -1018,51 +837,237 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "GB0508N1ykkYVPxgjrhrRIdaY3w",
+      "etag": "ND_Nvu96JZPUlU7eHaVjrtXy6oE",
       "id": {
         "kind": "youtube#video",
-        "videoId": "m-x6v0rIDLs"
+        "videoId": "a60w7qmXhGc"
       },
       "snippet": {
-        "publishedAt": "2026-11-07T08:30:00Z",
-        "channelId": "UC5BeHwMJxoE3GOFTbWGqX3A",
-        "title": "말하는 치이카와 2",
-        "description": "말하는 치이카와 진짜진짜 다 모아왔습니다! #먼작귀 #치이카와 #우사기.",
+        "publishedAt": "2026-12-06T04:00:14Z",
+        "channelId": "UCt2KVjrzBi3ijXsmo5qozew",
+        "title": "치이카와가 우사기한테 당하는 순간 TOP6",
+        "description": "간식부터 간지럼까지, 우사기 옆에만 가면 손해 보는 치이카와 #먼작귀 #우사기 #치이카와 #먼작귀쇼츠 #ちいかわ.",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/default.jpg",
+            "url": "https://i.ytimg.com/vi/a60w7qmXhGc/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/a60w7qmXhGc/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/a60w7qmXhGc/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/a60w7qmXhGc/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/a60w7qmXhGc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "달곰클립",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-06T04:00:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nA1v3g-anMNKEGotoSE9Pxw4iA0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hv2io36aKGA"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-24T03:52:02Z",
+        "channelId": "UCrmMDYL-hYk5LADpDoVWddA",
+        "title": "치이카와랑 같이 공부해요! 🐹📝 ｜50/10 뽀모도로｜치이카와 스터디윗미 STUDY WITH ME｜🎧 빗소리, 사각사각 필기 소리 ASMR",
+        "description": "치이카와 #먼작귀 #chiikawa #ちいかわ #스터디윗미 #studywithme #뽀모도로 #pomodoro #ASMR 아기햄찌가 울지도 않고 열심히 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           },
-          "qhd": {
-            "url": "https://i.ytimg.com/vi/m-x6v0rIDLs/qhddefault.jpg",
-            "width": 2560,
-            "height": 1440
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/hv2io36aKGA/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
           }
         },
-        "channelTitle": "먼작교",
+        "channelTitle": "까르 ASMR",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-11-07T08:30:00Z"
+        "publishTime": "2026-10-24T03:52:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LKxI6HRvN6pCp29_qIS0NCRbMVk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "oU3in_DO4CI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-19T00:00:22Z",
+        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
+        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 257화_해피 버스데이",
+        "description": "먼가 작고 귀여운 녀석 257화 해피 버스데이 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/oU3in_DO4CI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "AniBox",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-19T00:00:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EguqO3PE-mjxiuW3P4bDYE6Hrxw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "10NHk3eZRTY"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-05T09:55:21Z",
+        "channelId": "UCbfH-gSNJRnMA5XQJ0vLs3w",
+        "title": "할 말은 하고 사는 치이카와",
+        "description": "치이카와 #먼작귀 #귀여운.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/10NHk3eZRTY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "푸르르",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-05T09:55:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8qN1hoI2HLDL_DAcMsebwZbkI5E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MVOyh2ItiLw"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T00:01:06Z",
+        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
+        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 265화_샘솟는 곳 1",
+        "description": "먼가 작고 귀여운 녀석 265화 샘솟는 곳 1 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/MVOyh2ItiLw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "AniBox",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T00:01:06Z"
       }
     },
     {
@@ -1116,51 +1121,46 @@
     },
     {
       "kind": "youtube#searchResult",
-      "etag": "Fs-9s7IyqKQdk70HyNY_aqD8CH8",
+      "etag": "dDmP0L8WXAJ7K0wIzpFPJAEAb7U",
       "id": {
         "kind": "youtube#video",
-        "videoId": "LgIgbbrbZ3g"
+        "videoId": "hFL5BvfGnac"
       },
       "snippet": {
-        "publishedAt": "2026-11-19T00:01:18Z",
-        "channelId": "UCBTSkFNWmoOkBeZwANcbiIA",
-        "title": "[전편공개]먼작귀(먼가 작고 귀여운 녀석) 258화_빙수 시럽",
-        "description": "먼가 작고 귀여운 녀석 258화 빙수 시럽 #먼작귀 #먼가작고귀여운녀석 #먼가_작고_귀여운_녀석 #치이카와 #하치와레 #토끼 ...",
+        "publishedAt": "2026-12-15T11:32:27Z",
+        "channelId": "UCtKaWarbIgekUqjGV_uEw3A",
+        "title": "레전드 &quot;치이카와&quot; 더빙 등장 🍪",
+        "description": "안녕하세요! 치지직에서 방송하는 버튜버 이무지입니다! 다양한 영상 올릴 계획이니 구독 좋아요 많이 부탁드려요 ( •̀ᄇ• ́)ﻭ✧ 이무지 ...",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/default.jpg",
+            "url": "https://i.ytimg.com/vi/hFL5BvfGnac/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/hFL5BvfGnac/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/hFL5BvfGnac/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/hFL5BvfGnac/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/hFL5BvfGnac/maxresdefault.jpg",
             "width": 1280,
             "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/LgIgbbrbZ3g/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
           }
         },
-        "channelTitle": "AniBox",
+        "channelTitle": "이무지",
         "liveBroadcastContent": "none",
-        "publishTime": "2026-11-19T00:01:18Z"
+        "publishTime": "2026-12-15T11:32:27Z"
       }
     }
   ]
