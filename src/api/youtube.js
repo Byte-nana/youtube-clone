@@ -15,3 +15,10 @@ export async function getPopularVideos() {
 
   return data.items;
 }
+
+export async function getVideoDetails() {
+  const res = await fetch('/data/details.json');
+  const data = await res.json();
+
+  return data.items[0];
+}

@@ -1,3 +1,9 @@
+import VideoContent from '../components/VideoContent';
+
 export default function VideoDetail() {
-  return <div>videoDetail</div>;
+  return (
+    <>
+      <VideoContent />
+    </>
+  );
 }
