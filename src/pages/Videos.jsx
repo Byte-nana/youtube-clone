@@ -1,8 +1,10 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useParams } from 'react-router';
-import VideoCard from '../components/VideoCard.jsx';
+import VideoCard from '../components/Video/VideoCard.jsx';
 import { searchVideos } from '../api/youtube.js';
+import VideoThumbnail from '../components/Video/VideoThumbnail.jsx';
+import ChannelInfo from '../components/channel/ChannelInfo.jsx';
 
 export default function Videos() {
   let { search } = useParams();
@@ -36,9 +38,11 @@ export default function Videos() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard id={id} image={thumbnails.medium.url} title={title}>
+              <VideoCard id={id}>
+                <VideoThumbnail image={thumbnails.medium.url} />
+                <p>{title}</p>
                 <p>{publishTime}</p>
-                <p>{channelTitle}</p>
+                {/* <ChannelInfo /> */}
                 <p>{description}</p>
               </VideoCard>
             </li>

@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query';
-import { getRelatedVideos } from '../api/youtube';
+import { getRelatedVideos } from '../../api/youtube.js';
 import VideoCard from './VideoCard.jsx';
+import VideoThumbnail from './VideoThumbnail.jsx';
 
 export default function RelatedVideos() {
   const {
@@ -22,7 +23,9 @@ export default function RelatedVideos() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard image={thumbnails.medium.url} title={title}>
+              <VideoCard id={id}>
+                <VideoThumbnail image={thumbnails.medium.url} />
+                <p>{title}</p>
                 <p>{channelTitle}</p>
                 <p>{publishTime}</p>
               </VideoCard>

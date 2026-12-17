@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
-import { getVideoDetails } from '../api/youtube.js';
+import { getVideoDetails } from '../../api/youtube.js';
+import ChannelInfo from '../channel/ChannelInfo.jsx';
 
 export default function VideoContent() {
   const {
@@ -26,7 +27,7 @@ export default function VideoContent() {
       {video && (
         <article>
           <h2>{title}</h2>
-          <p>{channelTitle}</p>
+          {/* <ChannelInfo /> */}
           <p>like: {likeCount}</p>
           <div>
             <p>view count: {viewCount}</p>

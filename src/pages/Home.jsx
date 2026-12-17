@@ -1,6 +1,8 @@
 import { useQuery } from '@tanstack/react-query';
 import { getPopularVideos } from '../api/youtube';
-import VideoCard from '../components/VideoCard.jsx';
+import VideoCard from '../components/video/VideoCard.jsx';
+import ChannelAvatar from '../components/channel/ChannelAvatar.jsx';
+import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
 
 export default function Home() {
   const {
@@ -23,7 +25,10 @@ export default function Home() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard id={id} image={thumbnails.medium.url} title={title}>
+              <VideoCard id={id}>
+                <VideoThumbnail image={thumbnails.medium.url} />
+                {/* <ChannelAvatar /> */}
+                <p>{title}</p>
                 <p>{channelTitle}</p>
                 <p>{viewCount}</p>
                 <p>{publishedAt}</p>
