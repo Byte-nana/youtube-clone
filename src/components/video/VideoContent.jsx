@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { getVideoDetails } from '../../api/youtube.js';
+import { getChannelInfo, getVideoDetails } from '../../api/youtube.js';
 import ChannelInfo from '../channel/ChannelInfo.jsx';
 
 export default function VideoContent() {
@@ -9,13 +9,19 @@ export default function VideoContent() {
     data: video,
   } = useQuery({ queryKey: ['details'], queryFn: getVideoDetails });
 
+  const { data: channelInfo } = useQuery({
+    queryKey: ['channelInfo'],
+    queryFn: getChannelInfo,
+  });
+
   if (isPending) return <p>Loading...</p>;
   if (isError) return <p>Something went wrong.</p>;
 
   const {
-    snippet: { publishedAt, title, description, channelTitle },
+    snippet: { publishedAt, title, description },
     statistics: { likeCount, viewCount },
   } = video;
+
   return (
     <section>
       <iframe
@@ -27,7 +33,11 @@ export default function VideoContent() {
       {video && (
         <article>
           <h2>{title}</h2>
-          {/* <ChannelInfo /> */}
+          <ChannelInfo
+            image={channelInfo.snippet.thumbnails.medium.url}
+            title={channelInfo.snippet.title}
+            subscriberCount={channelInfo.statistics.subscriberCount}
+          />
           <p>like: {likeCount}</p>
           <div>
             <p>view count: {viewCount}</p>

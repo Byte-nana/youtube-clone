@@ -33,3 +33,17 @@ export async function getRelatedVideos() {
 
   return related;
 }
+
+export async function getChannelAvatar() {
+  const res = await fetch('/data/channel.json');
+  const data = await res.json();
+
+  return data.items[0].snippet.thumbnails.medium.url;
+}
+
+export async function getChannelInfo() {
+  const res = await fetch('/data/channel.json');
+  const data = await res.json();
+
+  return data.items[0];
+}
