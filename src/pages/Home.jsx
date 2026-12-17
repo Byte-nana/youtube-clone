@@ -23,7 +23,7 @@ export default function Home() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard image={thumbnails.medium.url} title={title}>
+              <VideoCard id={id} image={thumbnails.medium.url} title={title}>
                 <p>{channelTitle}</p>
                 <p>{viewCount}</p>
                 <p>{publishedAt}</p>

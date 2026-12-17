@@ -36,7 +36,7 @@ export default function Videos() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard image={thumbnails.medium.url} title={title}>
+              <VideoCard id={id} image={thumbnails.medium.url} title={title}>
                 <p>{publishTime}</p>
                 <p>{channelTitle}</p>
                 <p>{description}</p>
