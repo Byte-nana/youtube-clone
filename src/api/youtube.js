@@ -22,3 +22,14 @@ export async function getVideoDetails() {
 
   return data.items[0];
 }
+
+export async function getRelatedVideos() {
+  const res = await fetch('/data/related.json');
+  const data = await res.json();
+  const related = data.items.map((video) => ({
+    ...video,
+    id: video.id.videoId,
+  }));
+
+  return related;
+}
