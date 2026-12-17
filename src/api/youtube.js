@@ -8,3 +8,10 @@ export async function searchVideos() {
 
   return videos;
 }
+
+export async function getPopularVideos() {
+  const res = await fetch('/data/popular.json');
+  const data = await res.json();
+
+  return data.items;
+}
