@@ -29,7 +29,7 @@ export default function Home() {
             statistics: { viewCount },
           } = video;
           return (
-            <li key={id}>
+            <li key={id} className='w-full'>
               <VideoCard id={id} variant='home'>
                 <VideoThumbnail image={thumbnails.medium.url} />
                 <div className='flex  gap-x-4'>

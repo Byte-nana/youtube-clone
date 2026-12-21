@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useParams } from 'react-router';
-import VideoCard from '../components/Video/VideoCard.jsx';
-import { searchVideos } from '../api/youtube.js';
-import VideoThumbnail from '../components/Video/VideoThumbnail.jsx';
+import VideoCard from '../components/video/VideoCard.jsx';
+import { getChannelAvatar, searchVideos } from '../api/youtube.js';
+import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
 import ChannelInfo from '../components/channel/ChannelInfo.jsx';
 
 export default function Videos() {
@@ -17,6 +17,11 @@ export default function Videos() {
   } = useQuery({
     queryKey: ['videos'],
     queryFn: searchVideos,
+  });
+
+  const { data: channelAvatar } = useQuery({
+    queryKey: ['avatar'],
+    queryFn: getChannelAvatar,
   });
 
   if (isPending) return <p>Loading...</p>;
@@ -38,12 +43,14 @@ export default function Videos() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard id={id}>
+              <VideoCard id={id} variant='search'>
                 <VideoThumbnail image={thumbnails.medium.url} />
-                <p>{title}</p>
-                <p>{publishTime}</p>
-                {/* <ChannelInfo /> */}
-                <p>{description}</p>
+                <div className='text-text-accent'>
+                  <h2 className='text-white text-lg line-clamp-2'>{title}</h2>
+                  <p className='mb-4 text-sm'>{publishTime}</p>
+                  <ChannelInfo image={channelAvatar} title={channelTitle} />
+                  <p className='mt-4 text-sm line-clamp-2'>{description}</p>
+                </div>
               </VideoCard>
             </li>
           );

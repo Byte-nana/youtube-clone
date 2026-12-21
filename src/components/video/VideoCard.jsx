@@ -1,7 +1,8 @@
 import { useNavigate } from 'react-router';
 
 const variants = {
-  home: 'flex flex-col',
+  home: 'flex flex-col gap-2',
+  search: 'grid grid-cols-2 mx-auto gap-4 lg:max-w-4/5 ',
 };
 
 export default function VideoCard({ id, variant = 'home', children }) {
@@ -14,7 +15,7 @@ export default function VideoCard({ id, variant = 'home', children }) {
   return (
     <section
       onClick={handleClick}
-      className={`${variants[variant]} p-4 gap-2 rounded-xl overflow-hidden duration-300 ease-in hover:bg-bg-accent`}
+      className={`p-4  rounded-xl overflow-hidden duration-300 ease-in hover:bg-bg-accent ${variants[variant]} `}
     >
       {children}
     </section>
