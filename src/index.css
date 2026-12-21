@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-accent: #ff0033;
+
+  --color-bg-accent: #222222;
+}
+
+#root {
+  background-color: #0f0f0f;
+  color: white;
+}
