@@ -20,7 +20,7 @@ export default function Home() {
   if (isError) return <p>Something went wrong.... </p>;
 
   return (
-    <ul>
+    <ul className='w-full inline-grid gap-4 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3'>
       {videos &&
         videos.map((video) => {
           const {
@@ -30,13 +30,19 @@ export default function Home() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard id={id}>
+              <VideoCard id={id} variant='home'>
                 <VideoThumbnail image={thumbnails.medium.url} />
-                <ChannelAvatar image={channelAvatar} />
-                <p>{title}</p>
-                <p>{channelTitle}</p>
-                <p>{viewCount}</p>
-                <p>{publishedAt}</p>
+                <div className='flex  gap-x-4'>
+                  <ChannelAvatar image={channelAvatar} />
+                  <div className='flex-auto'>
+                    <h2 className='text-lg font-semibold'>{title}</h2>
+                    <div className='flex gap-x-2 text-text-accent'>
+                      <p>{channelTitle}</p>
+                      <p>{viewCount}</p>
+                      <p>{publishedAt}</p>
+                    </div>
+                  </div>
+                </div>
               </VideoCard>
             </li>
           );

@@ -3,6 +3,8 @@
 @theme {
   --color-accent: #ff0033;
 
+  --color-text-accent: #999999;
+
   --color-bg-accent: #222222;
 }
 
