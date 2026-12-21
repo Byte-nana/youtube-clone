@@ -2,9 +2,10 @@ import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useParams } from 'react-router';
 import VideoCard from '../components/video/VideoCard.jsx';
-import { YoutubeChannel, YoutubeVideos } from '../api/youtube.js';
+import { Youtube } from '../api/youtube.js';
 import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
 import ChannelInfo from '../components/channel/ChannelInfo.jsx';
+import { FakeYoutube } from '../api/fakeYoutubeClient.js';
 
 export default function Videos() {
   let { search } = useParams();
@@ -17,7 +18,8 @@ export default function Videos() {
   } = useQuery({
     queryKey: ['videos'],
     queryFn: () => {
-      const youtube = new YoutubeVideos();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
       return youtube.search();
     },
   });
@@ -25,8 +27,9 @@ export default function Videos() {
   const { data: channelAvatar } = useQuery({
     queryKey: ['avatar'],
     queryFn: () => {
-      const youtubeChannel = new YoutubeChannel();
-      return youtubeChannel.avatar();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
+      return youtube.avatar();
     },
   });
 

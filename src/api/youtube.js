@@ -1,54 +1,42 @@
-export class YoutubeVideos {
-  async search() {
-    const res = await fetch('/data/keyword.json');
-    const data = await res.json();
-    const videos = data.items.map((item) => ({
-      ...item,
-      id: item.id.videoId,
-    }));
-
-    return videos;
+export class Youtube {
+  constructor(client) {
+    this.client = client;
   }
 
-  async popular() {
-    const res = await fetch('/data/popular.json');
-    const data = await res.json();
-    console.log(data);
-
-    return data.items;
+  search() {
+    return this.client.search();
   }
 
-  async details() {
-    const res = await fetch('/data/details.json');
-    const data = await res.json();
-
-    return data.items[0];
+  popular() {
+    return this.client.popular();
   }
 
-  async related() {
-    const res = await fetch('/data/related.json');
-    const data = await res.json();
-    const related = data.items.map((video) => ({
-      ...video,
-      id: video.id.videoId,
-    }));
+  details() {
+    return this.client.details();
+  }
 
-    return related;
+  related() {
+    return this.client.related();
+  }
+
+  avatar() {
+    return this.client.avatar();
+  }
+
+  channel() {
+    return this.client.channel();
   }
 }
 
-export class YoutubeChannel {
-  async avatar() {
-    const res = await fetch('/data/channel.json');
-    const data = await res.json();
+// const popular = `https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2Cstatistics&chart=mostPopular&maxResults=30&regionCode=KR&key={}
+// `;
 
-    return data.items[0].snippet.thumbnails.medium.url;
-  }
+// const search = `https://youtube.googleapis.com/youtube/v3/search?part=snippet&maxResults=30&q=${keyword}&type=video&regionCode=KR&key={}
+// `;
 
-  async info() {
-    const res = await fetch('/data/channel.json');
-    const data = await res.json();
+// const detail = `https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2CContentDetails%2Cstatistics&id=${videoId}&key={}
+// `;
 
-    return data.items[0];
-  }
-}
+// const related = `https://youtube.googleapis.com/youtube/v3/search?part=snippet&maxResults=25&type=video&q=${searchKeyword}key={}`;
+
+// const channel = `https://youtube.googleapis.com/youtube/v3/channels?part=snippet%2CcontentDetails%2Cstatistics&id=${channelId}&key={}`;

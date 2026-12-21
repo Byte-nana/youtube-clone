@@ -1,7 +1,8 @@
 import { useQuery } from '@tanstack/react-query';
-import { YoutubeVideos } from '../../api/youtube.js';
+import { Youtube } from '../../api/youtube.js';
 import VideoCard from './VideoCard.jsx';
 import VideoThumbnail from './VideoThumbnail.jsx';
+import { FakeYoutube } from '../../api/fakeYoutubeClient.js';
 
 export default function RelatedVideos() {
   const {
@@ -11,7 +12,8 @@ export default function RelatedVideos() {
   } = useQuery({
     queryKey: ['related'],
     queryFn: () => {
-      const youtube = new YoutubeVideos();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
       return youtube.related();
     },
   });

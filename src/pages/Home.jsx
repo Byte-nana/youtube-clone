@@ -1,8 +1,9 @@
 import { useQuery } from '@tanstack/react-query';
-import { YoutubeChannel, YoutubeVideos } from '../api/youtube.js';
+import { Youtube } from '../api/youtube.js';
 import VideoCard from '../components/video/VideoCard.jsx';
 import ChannelAvatar from '../components/channel/ChannelAvatar.jsx';
 import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
+import { FakeYoutube } from '../api/fakeYoutubeClient.js';
 
 export default function Home() {
   const {
@@ -12,7 +13,8 @@ export default function Home() {
   } = useQuery({
     queryKey: ['popular'],
     queryFn: () => {
-      const youtube = new YoutubeVideos();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
       return youtube.popular();
     },
   });
@@ -20,8 +22,9 @@ export default function Home() {
   const { data: channelAvatar } = useQuery({
     queryKey: ['avatar'],
     queryFn: () => {
-      const youtubeChannel = new YoutubeChannel();
-      return youtubeChannel.avatar();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
+      return youtube.avatar();
     },
   });
 

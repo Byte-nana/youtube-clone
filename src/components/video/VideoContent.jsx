@@ -1,7 +1,8 @@
 import { useQuery } from '@tanstack/react-query';
-import { YoutubeChannel, YoutubeVideos } from '../../api/youtube.js';
+import { Youtube } from '../../api/youtube.js';
 import ChannelInfo from '../channel/ChannelInfo.jsx';
 import { BsHandThumbsUpFill } from 'react-icons/bs';
+import { FakeYoutube } from '../../api/fakeYoutubeClient.js';
 
 export default function VideoContent() {
   const {
@@ -11,7 +12,8 @@ export default function VideoContent() {
   } = useQuery({
     queryKey: ['details'],
     queryFn: () => {
-      const youtube = new YoutubeVideos();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
       return youtube.details();
     },
   });
@@ -19,8 +21,9 @@ export default function VideoContent() {
   const { data: channelInfo } = useQuery({
     queryKey: ['channelInfo'],
     queryFn: () => {
-      const youtubeChannel = new YoutubeChannel();
-      return youtubeChannel.info();
+      const data = new FakeYoutube();
+      const youtube = new Youtube(data);
+      return youtube.channel();
     },
   });
 
