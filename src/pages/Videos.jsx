@@ -48,7 +48,12 @@ export default function Videos() {
                 <div className='text-text-accent'>
                   <h2 className='text-white text-lg line-clamp-2'>{title}</h2>
                   <p className='mb-4 text-sm'>{publishTime}</p>
-                  <ChannelInfo image={channelAvatar} title={channelTitle} />
+                  <ChannelInfo
+                    image={channelAvatar}
+                    size='30'
+                    title={channelTitle}
+                    variant='search'
+                  />
                   <p className='mt-4 text-sm line-clamp-2'>{description}</p>
                 </div>
               </VideoCard>

@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router';
 const variants = {
   home: 'flex flex-col gap-2',
   search: 'grid grid-cols-2 mx-auto gap-4 lg:max-w-4/5 ',
+  related: 'lg:grid lg:grid-cols-[2fr_1fr] lg:gap-2',
 };
 
 export default function VideoCard({ id, variant = 'home', children }) {

@@ -15,7 +15,7 @@ export default function RelatedVideos() {
 
   return (
     <section>
-      <ul>
+      <ul className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-1 '>
         {videos.map((video) => {
           const {
             id,
@@ -23,11 +23,13 @@ export default function RelatedVideos() {
           } = video;
           return (
             <li key={id}>
-              <VideoCard id={id}>
+              <VideoCard id={id} variant='related'>
                 <VideoThumbnail image={thumbnails.medium.url} />
-                <p>{title}</p>
-                <p>{channelTitle}</p>
-                <p>{publishTime}</p>
+                <div className='flex flex-col gap-2'>
+                  <h2 className='line-clamp-3'>{title}</h2>
+                  <p className='text-xs text-text-accent'>{channelTitle}</p>
+                  <p className='text-xs text-text-accent'>{publishTime}</p>
+                </div>
               </VideoCard>
             </li>
           );
