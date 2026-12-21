@@ -33,7 +33,7 @@ export default function Home() {
               <VideoCard id={id} variant='home'>
                 <VideoThumbnail image={thumbnails.medium.url} />
                 <div className='flex  gap-x-4'>
-                  <ChannelAvatar image={channelAvatar} />
+                  <ChannelAvatar image={channelAvatar} size='40' />
                   <div className='flex-auto'>
                     <h2 className='text-lg font-semibold'>{title}</h2>
                     <div className='flex gap-x-2 text-text-accent'>
