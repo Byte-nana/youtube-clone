@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { getRelatedVideos } from '../../api/youtube.js';
+import { YoutubeVideos } from '../../api/youtube.js';
 import VideoCard from './VideoCard.jsx';
 import VideoThumbnail from './VideoThumbnail.jsx';
 
@@ -8,7 +8,13 @@ export default function RelatedVideos() {
     isPending,
     isError,
     data: videos,
-  } = useQuery({ queryKey: ['related'], queryFn: getRelatedVideos });
+  } = useQuery({
+    queryKey: ['related'],
+    queryFn: () => {
+      const youtube = new YoutubeVideos();
+      return youtube.related();
+    },
+  });
 
   if (isPending) return <p>Loading...</p>;
   if (isError) return <p>Something went wrong...</p>;

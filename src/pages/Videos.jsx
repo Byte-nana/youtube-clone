@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useParams } from 'react-router';
 import VideoCard from '../components/video/VideoCard.jsx';
-import { getChannelAvatar, searchVideos } from '../api/youtube.js';
+import { YoutubeChannel, YoutubeVideos } from '../api/youtube.js';
 import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
 import ChannelInfo from '../components/channel/ChannelInfo.jsx';
 
@@ -16,12 +16,18 @@ export default function Videos() {
     data: videos,
   } = useQuery({
     queryKey: ['videos'],
-    queryFn: searchVideos,
+    queryFn: () => {
+      const youtube = new YoutubeVideos();
+      return youtube.search();
+    },
   });
 
   const { data: channelAvatar } = useQuery({
     queryKey: ['avatar'],
-    queryFn: getChannelAvatar,
+    queryFn: () => {
+      const youtubeChannel = new YoutubeChannel();
+      return youtubeChannel.avatar();
+    },
   });
 
   if (isPending) return <p>Loading...</p>;

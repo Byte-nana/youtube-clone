@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { getChannelInfo, getVideoDetails } from '../../api/youtube.js';
+import { YoutubeChannel, YoutubeVideos } from '../../api/youtube.js';
 import ChannelInfo from '../channel/ChannelInfo.jsx';
 import { BsHandThumbsUpFill } from 'react-icons/bs';
 
@@ -8,11 +8,20 @@ export default function VideoContent() {
     isPending,
     isError,
     data: video,
-  } = useQuery({ queryKey: ['details'], queryFn: getVideoDetails });
+  } = useQuery({
+    queryKey: ['details'],
+    queryFn: () => {
+      const youtube = new YoutubeVideos();
+      return youtube.details();
+    },
+  });
 
   const { data: channelInfo } = useQuery({
     queryKey: ['channelInfo'],
-    queryFn: getChannelInfo,
+    queryFn: () => {
+      const youtubeChannel = new YoutubeChannel();
+      return youtubeChannel.info();
+    },
   });
 
   if (isPending) return <p>Loading...</p>;

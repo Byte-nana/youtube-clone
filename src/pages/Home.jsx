@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
-import { getChannelAvatar, getPopularVideos } from '../api/youtube';
+import { YoutubeChannel, YoutubeVideos } from '../api/youtube.js';
 import VideoCard from '../components/video/VideoCard.jsx';
 import ChannelAvatar from '../components/channel/ChannelAvatar.jsx';
 import VideoThumbnail from '../components/video/VideoThumbnail.jsx';
@@ -9,11 +9,20 @@ export default function Home() {
     isPending,
     isError,
     data: videos,
-  } = useQuery({ queryKey: ['popular'], queryFn: getPopularVideos });
+  } = useQuery({
+    queryKey: ['popular'],
+    queryFn: () => {
+      const youtube = new YoutubeVideos();
+      return youtube.popular();
+    },
+  });
 
   const { data: channelAvatar } = useQuery({
     queryKey: ['avatar'],
-    queryFn: getChannelAvatar,
+    queryFn: () => {
+      const youtubeChannel = new YoutubeChannel();
+      return youtubeChannel.avatar();
+    },
   });
 
   if (isPending) return <p>Loading...</p>;
